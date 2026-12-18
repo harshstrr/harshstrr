@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1117" stop-opacity="0"/><stop offset="1" stop-color="#1a1040"/></linearGradient>
+<linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+<linearGradient id="w1" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".5"/><stop offset="1" stop-color="#8b5cf6" stop-opacity=".5"/></linearGradient>
+<linearGradient id="w2" x1="0" x2="1"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".45"/><stop offset="1" stop-color="#ec4899" stop-opacity=".45"/></linearGradient></defs>
+<style>@keyframes mv{from{transform:translateX(0)}to{transform:translateX(-600px)}}.w1{animation:mv 14s linear infinite}.w2{animation:mv 22s linear infinite reverse}</style>
+<rect width="1200" height="190" fill="url(#bg)"/>
+<g class="w2" opacity=".9"><path d="M0 120 Q150 80 300 120 T600 120 T900 120 T1200 120 T1500 120 T1800 120 V190 H0Z" fill="url(#w2)"/></g>
+<g class="w1"><path d="M0 140 Q150 100 300 140 T600 140 T900 140 T1200 140 T1500 140 T1800 140 V190 H0Z" fill="url(#w1)"/></g>
+<text x="600" y="62" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="800" fill="url(#t)">Thanks for stopping by</text>
+<text x="600" y="92" text-anchor="middle" font-family="JetBrains Mono, Fira Code, SFMono-Regular, Consolas, monospace" font-size="14" fill="#94a3b8">while (alive) { learn(); build(); ship(); }</text>
+</svg>

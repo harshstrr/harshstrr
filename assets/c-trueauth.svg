@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="212" viewBox="0 0 540 212">
+<defs><linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1626"/><stop offset="1" stop-color="#080b14"/></linearGradient>
+<filter id="bl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="38"/></filter>
+<clipPath id="c"><rect x="2" y="2" width="536" height="208" rx="18"/></clipPath></defs>
+<style>@keyframes pu{0%,100%{opacity:.28}50%{opacity:.55}}.gl{animation:pu 4s ease-in-out infinite}
+@keyframes sh{from{stroke-dashoffset:0}to{stroke-dashoffset:-600}}.br{stroke-dasharray:140 460;animation:sh 6s linear infinite}</style>
+<rect x="2" y="2" width="536" height="208" rx="18" fill="url(#bg)"/>
+<g clip-path="url(#c)"><circle class="gl" cx="500" cy="20" r="80" fill="#22c55e" filter="url(#bl)"/><circle class="gl" cx="30" cy="212" r="70" fill="#22d3ee" filter="url(#bl)" style="animation-delay:2s"/></g>
+<rect x="2" y="2" width="536" height="208" rx="18" fill="none" stroke="#22c55e" stroke-opacity=".35" stroke-width="1.5"/>
+<rect class="br" x="2" y="2" width="536" height="208" rx="18" fill="none" stroke="url(#bd)" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="28" y="26" width="46" height="46" rx="13" fill="url(#bd)"/>
+<text x="51" y="57" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="800" fill="#05060f">Ta</text>
+<text x="90" y="46" font-family="Segoe UI, -apple-system, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#fff">TrueAuth</text>
+<text x="90" y="67" font-family="Segoe UI, -apple-system, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#22c55e">Secure, minimal authentication</text>
+<text x="506" y="40" text-anchor="end" font-family="Segoe UI, -apple-system, Helvetica Neue, Arial, sans-serif" font-size="20" fill="#64748b">↗</text><text x="28" y="112" font-family="Segoe UI, -apple-system, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#9ca3af">OTP, JWT, Google &amp; GitHub sign-in in one clean,</text><text x="28" y="134" font-family="Segoe UI, -apple-system, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#9ca3af">drop-in package for any project.</text><rect x="28" y="160" width="100" height="26" rx="13" fill="#22c55e" fill-opacity=".12" stroke="#22c55e" stroke-opacity=".45"/><text x="78" y="178" text-anchor="middle" font-family="JetBrains Mono, Fira Code, SFMono-Regular, Consolas, monospace" font-size="12" fill="#e2e8f0">JavaScript</text><rect x="136.0" y="160" width="47" height="26" rx="13" fill="#22c55e" fill-opacity=".12" stroke="#22c55e" stroke-opacity=".45"/><text x="159" y="178" text-anchor="middle" font-family="JetBrains Mono, Fira Code, SFMono-Regular, Consolas, monospace" font-size="12" fill="#e2e8f0">JWT</text><rect x="190.8" y="160" width="62" height="26" rx="13" fill="#22c55e" fill-opacity=".12" stroke="#22c55e" stroke-opacity=".45"/><text x="222" y="178" text-anchor="middle" font-family="JetBrains Mono, Fira Code, SFMono-Regular, Consolas, monospace" font-size="12" fill="#e2e8f0">OAuth</text></svg>
